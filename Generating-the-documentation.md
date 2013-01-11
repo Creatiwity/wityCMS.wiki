@@ -5,12 +5,14 @@ For this tutorial we will suppose that you use a Wamp server and you want to use
 
 ## Installing PEAR
 
-First download the PEAR installation script [here (PEAR)](http://pear.php.net/go-pear.phar).
-Find your Wamp installation directory and then go down `%WAMP%\bin\php\php[PHP_VERSION]\`, and then copy the file previously downloaded in this directory.
-Open a command prompt in administrator mode (normally Administrator mode is not needed but, because of a bug during the installation, I had no coice, maybe you'll have ^^).
-Execute `%WAMP%\bin\php\php[PHP_VERSION]\php.exe go-pear.phar` and follow the instructions.
+- First download the PEAR installation script [here (PEAR)](http://pear.php.net/go-pear.phar).
+- Find your Wamp installation directory and then go down `%WAMP%\bin\php\php[PHP_VERSION]\`, and then copy the file previously downloaded in this directory.
+- Open a command prompt in administrator mode (normally Administrator mode is not needed but, because of a bug during the installation, I had no coice, maybe you'll have ^^).
+- Execute `%WAMP%\bin\php\php[PHP_VERSION]\php.exe go-pear.phar` and follow the instructions.
+
 Be careful with the initial web path which should be set to `%WAMP%\www\` and you can try to change the path for the pear.ini file which by default in your `C:\Windows` directory (that's why you need administrator privileges, when I tried to change this path, the installation failed, so ...).
-When the script has done, don't forget to launch the reg file which has been created in your `%WAMP%\bin\php\php[PHP_VERSION]\` directory.
+
+- When the script has done, don't forget to launch the reg file which has been created in your `%WAMP%\bin\php\php[PHP_VERSION]\` directory.
 
 ## Installing phpDocumentor 2
 
