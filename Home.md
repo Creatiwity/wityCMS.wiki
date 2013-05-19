@@ -1,1 +1,1 @@
-Welcome to the Wity-Lite wiki!
+Welcome to the WityCMS wiki!
