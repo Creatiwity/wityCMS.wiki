@@ -19,7 +19,7 @@ Be careful with the initial web path which should be set to `%WAMP%\www\` and yo
 Just type these two commands:
 > `pear channel-discover pear.phpdoc.org`
 
-> `pear install phpdoc/phpDocumentor-alpha`
+> `pear install phpdoc/phpDocumentor`
 
 You're almost done. Go back in `%WAMP%\bin\php\php[PHP_VERSION]\` and edit php.ini in order to remove the **;** (uncomment) the line `extension=php_xsl.dll` (line 990 in my php.ini file).
 
