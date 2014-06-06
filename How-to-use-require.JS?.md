@@ -13,13 +13,13 @@ require(['jquery'], function($) {
 
 Note: never precise the .js extension when you deal with require.js.
 
-## In PHP
+## Load module from PHP
 
 1. Store your file in a /js/ subfolder located at the root of your app folder: `/my-app/js/script.js`
 2. When calling your file from the view with require, prefix it with a `apps!` string: `$this->assign('require', 'apps!my-app/script');`.
 The file `/my-app/js/script.js` will automatically be called
 
-## Directly from theme
+## Load module directly from theme
 
 You can call your file directly from the theme by modifying the JS variable `require` declared in header:
 
