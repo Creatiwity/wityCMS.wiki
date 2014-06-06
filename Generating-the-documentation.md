@@ -1,4 +1,4 @@
-# How to generate Wity-lite documentation ?
+# How to generate wityCMS documentation ?
 
 We decided to use [phpDocumentor 2](http://phpdoc.org/) which is a tool derived from the merge between DocBlox and the well-known phpDocumentor.
 For this tutorial we will suppose that you use a Wamp server and you want to use phpDocumentor 2 from your existing Wamp installation. In order to install phpDocumentor 2 on Wamp, you'll need to install PEAR.
@@ -25,7 +25,7 @@ You're almost done. Go back in `%WAMP%\bin\php\php[PHP_VERSION]\` and edit php.i
 
 ## Generating documentation
 
-In the Wity-lite project, execute `makedoc.bat`. The documentation will be generated in the `doc` directory of the project.
+In the wityCMS project, execute `makedoc.bat`. The documentation will be generated in the `doc` directory of the project.
 
 **Finally open doc/index.html in order to view the newly-generated documentation.**
  
