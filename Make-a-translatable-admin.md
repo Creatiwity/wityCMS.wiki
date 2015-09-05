@@ -98,8 +98,10 @@ foreach ($translatable_fields as $field) {
 		}
 	}
 }
+```
 
 # Treat values in Model
+```php
 // Insert in root table
 $prep = $this->db->prepare('
 	INSERT INTO page(parent, menu, image)
